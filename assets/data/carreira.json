@@ -1,0 +1,190 @@
+{
+  "seo": {
+    "title": "Gyovanna Silva Gonçalves ",
+    "description": "Mapa de carreira Análise de Dados e Sistemas",
+    "author": "Gyovanna Silva Gonçalves",
+    "canonicalUrl": "#"
+  },
+  "profile": {
+    "name": "Gyovanna Silva Gonçalves",
+    "headline": "Analista de Sistemas e Dados",
+    "email": "gyovannasilva906@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/gyovanna-goncalves",
+    "github": "https://github.com/GGyovanna",
+    "photo": "assets/images/profile.jpg",
+    "photoAlt": "Foto de Gyovanna Silva Gonçalves",
+    "summary": "Sou uma profissional de tecnologia em formação, com interesse em construir minha carreira como Analista de Sistemas e Analista de Dados. Concluí o PROPROFISSÃO do Instituto PROA, onde desenvolvi uma base sólida em tecnologia e adquiri conhecimentos que despertaram meu interesse pela área. Atualmente, curso Análise e Desenvolvimento de Sistemas (ADS), buscando ampliar meus conhecimentos técnicos e me preparar para os desafios do mercado. Pretendo utilizar a tecnologia e a análise de dados para desenvolver soluções que contribuam para a melhoria de processos, apoiem a tomada de decisões e gerem resultados para as organizações.",
+    "cvUrl": "https://docs.google.com/document/d/1A-wC92y5Mxq0dxWJXHruVCunQcfW-N6E/edit"
+  },
+  "contacts": [
+    {
+    "label": "gyovannasilva906@gmail.com",
+    "url": "mailto:gyovannasilva906@gmail.com"
+  },
+  {
+    "label": "LinkedIn",
+    "url": "https://www.linkedin.com/in/gyovanna-gonçalves"
+  },
+  {
+    "label": "GitHub",
+    "url": "https://github.com/GGyovanna"
+  }
+  ],
+  "careerSteps": [
+    {
+      "title": "Analista de Sistemas/Dados (Júnior)",
+      "description": "Conquistar minha primeira oportunidade como Estagiária ou Analista Júnior representa o início da minha trajetória profissional na área de tecnologia. Meu objetivo é aplicar os conhecimentos adquiridos em Análise e Desenvolvimento de Sistemas, transformando dados e informações em soluções que contribuam para a melhoria dos processos e da tomada de decisões nas organizações.",
+      "softSkills": [
+        "Comunicação clara e trabalho em equipe",
+        "Pensamento analítico",
+        "Organização e gestão do tempo",
+        "Proatividade e vontade de aprender",
+        "Atenção aos detalhes",
+        "Resolução de problemas",
+        "Adaptabilidade",
+        "Responsabilidade profissional"
+      ],
+      "roadmap": [
+        "SQL e Banco de Dados Relacionais",
+        "Excel Avançado",
+        "Power BI",
+        "Python para análise de dados",
+        "Modelagem de Dados",
+        "Levantamento e documentação de requisitos",
+        "UML e processos de negócio",
+        "Git e GitHub"
+      ]
+    },
+    {
+      "title": "Analista de Sistemas/Dados (Pleno)",
+      "description": "Consolidar minha experiência técnica e atuar em projetos mais complexos, participando ativamente da análise de processos, desenvolvimento de soluções estratégicas e construção de indicadores para apoiar a tomada de decisões.",
+      "softSkills": [
+        "Comunicação assertiva",
+        "Visão de negócio",
+        "Pensamento crítico",
+        "Autonomia",
+        "Capacidade de negociação",
+        "Inteligência emocional",
+        "Gestão de prioridades",
+        "Trabalho colaborativo"
+      ],
+      "roadmap": [
+        "SQL Avançado",
+        "Python para automação e análise de dados",
+        "Power BI e Tableau Avançado",
+        "Data Warehouse e ETL",
+        "Estatística aplicada",
+        "Cloud Computing (AWS ou Azure)",
+        "Metodologias Ágeis",
+        "Integração de APIs e sistemas"
+      ]
+    },
+    {
+      "title": "Analista de Sistemas/Dados (Sênior)",
+      "description": "Tornar-me uma referência técnica e estratégica, liderando iniciativas de transformação digital e apoiando equipes na tomada de decisões.",
+      "softSkills": [
+        "Liderança e mentoria",
+        "Comunicação avançada",
+        "Visão estratégica",
+        "Tomada de decisão",
+        "Gestão de conflitos",
+        "Capacidade analítica avançada",
+        "Planejamento estratégico",
+        "Influência positiva e colaboração"
+      ],
+      "roadmap": [
+        "Arquitetura de Dados",
+        "Engenharia de Dados",
+        "Big Data",
+        "Governança de Dados",
+        "Machine Learning",
+        "Inteligência Artificial aplicada aos negócios",
+        "Segurança da Informação",
+        "Gestão de Projetos e Produtos",
+        "Data Lake e processamento distribuído"
+      ]
+    },
+    {
+      "title": "Especialista em Dados e Soluções Tecnológicas",
+      "description": "Transformar dados em vantagem competitiva para as organizações, definindo estratégias, arquiteturas e soluções inovadoras.",
+      "softSkills": [
+        "Visão estratégica",
+        "Liderança inspiradora",
+        "Comunicação executiva",
+        "Inovação e criatividade",
+        "Pensamento sistêmico",
+        "Gestão de mudanças",
+        "Capacidade de influência",
+        "Tomada de decisão baseada em dados"
+      ],
+      "roadmap": [
+        "Arquitetura de Soluções",
+        "Inteligência Artificial e Machine Learning Avançado",
+        "Engenharia de Dados em Nuvem",
+        "Governança e Qualidade de Dados",
+        "Analytics Avançado",
+        "Business Intelligence Estratégico",
+        "Segurança e Privacidade de Dados",
+        "Gestão Estratégica de Tecnologia"
+      ]
+    }
+  ],
+  "skillGroups": [
+    {
+      "title": "Frontend",
+      "skills": [
+        {
+          "name": "HTML",
+          "level": 80
+        },
+        {
+          "name": "CSS",
+          "level": 90
+        },
+        {
+          "name": "JavaScript",
+          "level": 30
+        },
+        {
+          "name": "React",
+          "level": 60
+        }
+
+      ]
+    },
+    {
+      "title": "Backend",
+      "skills": [
+        {
+          "name": "Python",
+          "level": 75
+        },
+        {
+          "name": "mySQL",
+          "level": 80
+        }
+      ]
+    }
+  ],
+  "otherSkills": [
+    "Figma",
+    "BRModelo",
+    "Trabalho em equipe",
+    "Comunicação",
+    "Resolução de Problemas"
+  ],
+  "languages": [
+    {
+      "name": "Português",
+      "level": "Nativo"
+    },
+    {
+      "name": "Inglês",
+      "level": "Básico"
+    },
+    {
+      "name": "Espanhol",
+      "level": "intermediário"
+    }
+  ]
+}
